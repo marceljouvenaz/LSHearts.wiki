@@ -2,4 +2,7 @@ Welcome to the LSHearts wiki!
 
 A short documentation for the project.
 
-* https://github.com/marceljouvenaz/LSHearts/wiki/main.php
+To be read in this order:
+
+* [main.php](https://github.com/marceljouvenaz/LSHearts/wiki/main.php)
+* [HeartsGame](https://github.com/marceljouvenaz/LSHearts/wiki/HeartsGame)
