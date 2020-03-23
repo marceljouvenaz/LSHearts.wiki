@@ -6,3 +6,6 @@ To be read in this order:
 
 * [main.php](https://github.com/marceljouvenaz/LSHearts/wiki/main.php)
 * [HeartsGame](https://github.com/marceljouvenaz/LSHearts/wiki/HeartsGame)
+* [HeartsHand](https://github.com/marceljouvenaz/LSHearts/wiki/HeartsHand)
+* []
+* []
